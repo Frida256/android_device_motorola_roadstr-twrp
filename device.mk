@@ -41,3 +41,6 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_SOONG_NAMESPACES += \
     hardware/qcom-caf/bootctrl
+
+# Shipping API level
+PRODUCT_SHIPPING_API_LEVEL := 36
