@@ -37,7 +37,6 @@ OF_USE_LZ4_COMPRESSION := 1
 OF_SKIP_FBE_DECRYPTION := 1
 
 # Boot control
-OF_USE_AIDL_BOOT_CONTROL := 1
 
 # Disable automatic ORS reboot
 OF_DISABLE_ORS_AUTO_REBOOT := 1
