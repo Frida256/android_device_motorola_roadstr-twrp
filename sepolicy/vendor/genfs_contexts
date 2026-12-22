@@ -1,0 +1,5 @@
+# Qualcomm PMIC GLINK power supplies
+genfscon sysfs /devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:qcom,battery_charger/power_supply u:object_r:sysfs_batteryinfo:s0
+
+# Motorola charger power supplies
+genfscon sysfs /devices/platform/soc/soc:mmi,charger/power_supply u:object_r:sysfs_batteryinfo:s0
