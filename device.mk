@@ -48,7 +48,3 @@ PRODUCT_SHIPPING_API_LEVEL := 36
 # Recovery process scheduling configuration
 PRODUCT_COPY_FILES += \
     system/core/libprocessgroup/profiles/task_profiles.json:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/task_profiles.json
-
-# Recovery process scheduling configuration
-PRODUCT_COPY_FILES += \
-    system/core/libprocessgroup/profiles/task_profiles.json:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/task_profiles.json
