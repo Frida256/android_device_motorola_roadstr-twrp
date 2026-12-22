@@ -1,0 +1,5 @@
+
+# Allow direct firmware loading by the kernel in recovery.
+recovery_only(`
+    r_dir_file(kernel, firmware_file)
+')
