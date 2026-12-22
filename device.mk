@@ -34,3 +34,10 @@ PRODUCT_SOONG_NAMESPACES += \
 # Health HAL (AIDL)
 PRODUCT_PACKAGES += \
     android.hardware.health-service.example_recovery
+
+# Boot control HAL (AIDL)
+PRODUCT_PACKAGES += \
+    android.hardware.boot-service.qti.recovery
+
+PRODUCT_SOONG_NAMESPACES += \
+    hardware/qcom-caf/bootctrl
