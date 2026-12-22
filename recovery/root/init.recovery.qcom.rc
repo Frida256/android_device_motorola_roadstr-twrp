@@ -48,3 +48,7 @@ on fs
 
 on property:init.svc.fastbootd=running
     umount /vendor/firmware_mnt
+
+# Start Qualcomm AIDL Boot Control before recovery.
+on early-boot
+    start vendor.boot-qti
