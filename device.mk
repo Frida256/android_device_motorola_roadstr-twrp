@@ -30,3 +30,7 @@ PRODUCT_USE_DYNAMIC_PARTITIONS := true
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
+
+# Health HAL (AIDL)
+PRODUCT_PACKAGES += \
+    android.hardware.health-service.example_recovery
