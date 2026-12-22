@@ -1,0 +1,4 @@
+# Read ADSP firmware from the modem partition in recovery
+recovery_only(`
+    r_dir_file(ueventd, firmware_file)
+')
