@@ -52,3 +52,7 @@ PRODUCT_COPY_FILES += \
 # Recovery haptics kernel module
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/prebuilt/modules/aw_haptic_hv_v1_5.ko:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/aw_haptic_hv_v1_5.ko
+
+# Awinic RAM firmware for native LED haptics
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/prebuilt/firmware/haptic_ram.bin:$(TARGET_COPY_OUT_RECOVERY)/root/lib/firmware/haptic_ram.bin
