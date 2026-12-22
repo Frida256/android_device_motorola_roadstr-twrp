@@ -141,3 +141,6 @@ TARGET_USES_LOGD := true
 
 # SELinux
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
+
+# Recovery VINTF preparation
+BOARD_RECOVERY_IMAGE_PREPARE = bash $(DEVICE_PATH)/scripts/prepare-recovery.sh $(TARGET_RECOVERY_ROOT_OUT)
