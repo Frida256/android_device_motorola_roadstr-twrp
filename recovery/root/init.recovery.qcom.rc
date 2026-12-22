@@ -1,0 +1,15 @@
+# Qualcomm recovery initialization
+
+on init
+    setprop sys.usb.configfs 1
+    write /sys/class/backlight/panel0-backlight/brightness 200
+
+on property:ro.boot.usbcontroller=*
+    setprop sys.usb.controller ${ro.boot.usbcontroller}
+    wait /sys/bus/platform/devices/${ro.boot.usb.dwc3_msm:-a600000.ssusb}/mode 1
+    write /sys/bus/platform/devices/${ro.boot.usb.dwc3_msm:-a600000.ssusb}/mode peripheral
+    wait /sys/class/udc/${ro.boot.usbcontroller} 1
+
+on fs
+    wait /dev/block/platform/soc/${ro.boot.bootdevice} 5
+    symlink /dev/block/platform/soc/${ro.boot.bootdevice} /dev/block/bootdevice
