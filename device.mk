@@ -48,3 +48,7 @@ PRODUCT_SHIPPING_API_LEVEL := 36
 # Recovery process scheduling configuration
 PRODUCT_COPY_FILES += \
     system/core/libprocessgroup/profiles/task_profiles.json:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/task_profiles.json
+
+# Recovery haptics kernel module
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/prebuilt/modules/aw_haptic_hv_v1_5.ko:$(TARGET_COPY_OUT_RECOVERY)/root/lib/modules/aw_haptic_hv_v1_5.ko
