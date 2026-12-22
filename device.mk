@@ -49,17 +49,6 @@ PRODUCT_SHIPPING_API_LEVEL := 36
 PRODUCT_COPY_FILES += \
     system/core/libprocessgroup/profiles/task_profiles.json:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/task_profiles.json
 
-# Recovery haptics kernel module
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/prebuilt/modules/aw_haptic_hv_v1_5.ko:$(TARGET_COPY_OUT_RECOVERY)/root/lib/roadstr_modules/aw_haptic_hv_v1_5.ko
-
 # Awinic RAM firmware for native LED haptics
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/prebuilt/firmware/haptic_ram.bin:$(TARGET_COPY_OUT_RECOVERY)/root/lib/firmware/haptic_ram.bin
-
-# Isolated recovery haptic module metadata
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/prebuilt/modules/modules.dep:$(TARGET_COPY_OUT_RECOVERY)/root/lib/roadstr_modules/modules.dep \
-    $(LOCAL_PATH)/prebuilt/modules/modules.alias:$(TARGET_COPY_OUT_RECOVERY)/root/lib/roadstr_modules/modules.alias \
-    $(LOCAL_PATH)/prebuilt/modules/modules.softdep:$(TARGET_COPY_OUT_RECOVERY)/root/lib/roadstr_modules/modules.softdep \
-    $(LOCAL_PATH)/prebuilt/modules/modules.blocklist:$(TARGET_COPY_OUT_RECOVERY)/root/lib/roadstr_modules/modules.blocklist
