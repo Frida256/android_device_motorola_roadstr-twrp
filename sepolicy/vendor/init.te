@@ -1,0 +1,4 @@
+# Start ADSP for PMIC GLINK initialization in recovery
+recovery_only(`
+    allow init vendor_sysfs_adsp_remoteproc:file rw_file_perms;
+')

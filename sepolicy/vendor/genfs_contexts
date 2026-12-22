@@ -3,3 +3,6 @@ genfscon sysfs /devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:qco
 
 # Motorola charger power supplies
 genfscon sysfs /devices/platform/soc/soc:mmi,charger/power_supply u:object_r:sysfs_batteryinfo:s0
+
+# ADSP remote processor control
+genfscon sysfs /devices/platform/soc/3000000.remoteproc-adsp/remoteproc/remoteproc0/state u:object_r:vendor_sysfs_adsp_remoteproc:s0

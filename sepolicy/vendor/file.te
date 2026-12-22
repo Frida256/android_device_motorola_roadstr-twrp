@@ -1,0 +1,5 @@
+# Read-only modem firmware filesystem
+type firmware_file, fs_type, contextmount_type, vendor_file_type;
+
+# ADSP remote processor control
+type vendor_sysfs_adsp_remoteproc, fs_type, sysfs_type;
