@@ -138,3 +138,6 @@ TW_NO_HAPTICS := true
 # Recovery logging and runtime dependencies
 TWRP_INCLUDE_LOGCAT := true
 TARGET_USES_LOGD := true
+
+# SELinux
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor

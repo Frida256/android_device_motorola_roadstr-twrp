@@ -1,0 +1,3 @@
+# Boot control
+/dev/block/platform/soc/1d84000\.ufshc/by-name/misc    u:object_r:misc_block_device:s0
+/dev/block/by-name/misc                              u:object_r:misc_block_device:s0
