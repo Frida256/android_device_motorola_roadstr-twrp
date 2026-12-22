@@ -137,3 +137,7 @@ TW_EXCLUDE_DEFAULT_USB_INIT := true
 # Initial recovery bring-up
 TW_EXCLUDE_MTP := true
 TW_NO_HAPTICS := true
+
+# Recovery logging and runtime dependencies
+TWRP_INCLUDE_LOGCAT := true
+TARGET_USES_LOGD := true
