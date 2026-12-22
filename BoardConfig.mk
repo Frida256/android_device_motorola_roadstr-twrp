@@ -110,3 +110,7 @@ TARGET_KERNEL_VERSION := 6.6
 
 # Display density
 TARGET_SCREEN_DENSITY := 480
+
+# Partition output paths
+TARGET_COPY_OUT_SYSTEM_EXT := system_ext
+TARGET_COPY_OUT_PRODUCT := product
