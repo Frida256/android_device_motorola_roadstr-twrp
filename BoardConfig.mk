@@ -143,4 +143,13 @@ TARGET_USES_LOGD := true
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 
 # Recovery VINTF preparation
-BOARD_RECOVERY_IMAGE_PREPARE = bash $(DEVICE_PATH)/scripts/prepare-recovery.sh $(TARGET_RECOVERY_ROOT_OUT)
+BOARD_RECOVERY_IMAGE_PREPARE = bash $(DEVICE_PATH)/scripts/prepare-recovery.sh \
+    $(TARGET_RECOVERY_ROOT_OUT) \
+    $(SOONG_OUT_DIR)/.intermediates/system/sepolicy/file_contexts.concat.tmp/android_common/gen/file_contexts.concat.tmp \
+    $(PRODUCT_OUT)/obj/ETC/file_contexts.bin_intermediates/file_contexts.bin
+
+# Dependencies for recovery image preparation
+BOARD_RECOVERY_IMAGE_PREPARE_DEPS = \
+    $(DEVICE_PATH)/scripts/prepare-recovery.sh \
+    $(SOONG_OUT_DIR)/.intermediates/system/sepolicy/file_contexts.concat.tmp/android_common/gen/file_contexts.concat.tmp \
+    $(PRODUCT_OUT)/obj/ETC/file_contexts.bin_intermediates/file_contexts.bin
