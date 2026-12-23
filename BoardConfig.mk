@@ -132,6 +132,11 @@ TW_DEFAULT_BRIGHTNESS := 200
 # USB
 TW_EXCLUDE_DEFAULT_USB_INIT := true
 
+# USB OTG filesystem support
+TW_NO_EXFAT := false
+TW_NO_EXFAT_FUSE := false
+TW_INCLUDE_NTFS_3G := true
+
 # Initial recovery bring-up
 TW_EXCLUDE_MTP := true
 
