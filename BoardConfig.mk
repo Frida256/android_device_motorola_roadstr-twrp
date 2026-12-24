@@ -132,6 +132,10 @@ TW_DEFAULT_BRIGHTNESS := 8090
 
 
 # Encryption
+# Compile the full crypto stack, but keep existing userdata access locked
+# while the recovery/ROM version mismatch is unresolved.
+TW_INCLUDE_CRYPTO := true
+OF_ROADSTR_CRYPTO_DIAGNOSTIC := 1
 
 # USB
 TW_EXCLUDE_DEFAULT_USB_INIT := true
