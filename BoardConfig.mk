@@ -15,6 +15,10 @@ TARGET_CPU_ABI2 :=
 TARGET_CPU_VARIANT := generic
 TARGET_CPU_VARIANT_RUNTIME := oryon
 
+# Display wake support
+TW_NO_SCREEN_BLANK := true
+FOX_NO_BLANK_DT2W := 1
+
 # Platform
 TARGET_BOARD_PLATFORM := sun
 BOARD_USES_QCOM_HARDWARE := true
