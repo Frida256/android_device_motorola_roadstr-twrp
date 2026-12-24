@@ -35,3 +35,6 @@ cmp "$CONTEXTS_TEXT" "$ROOT/file_contexts"
 cmp "$CONTEXTS_BIN" "$ROOT/file_contexts.bin"
 
 echo "roadstr: Recovery SELinux contexts synchronized"
+
+# Package the audited Qualcomm crypto HAL diagnostic payload.
+bash "$(dirname "$0")/stage-crypto-hal.sh" "$ROOT"

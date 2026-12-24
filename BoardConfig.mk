@@ -162,3 +162,12 @@ BOARD_RECOVERY_IMAGE_PREPARE_DEPS = \
     $(DEVICE_PATH)/scripts/prepare-recovery.sh \
     $(SOONG_OUT_DIR)/.intermediates/system/sepolicy/file_contexts.concat.tmp/android_common/gen/file_contexts.concat.tmp \
     $(PRODUCT_OUT)/obj/ETC/file_contexts.bin_intermediates/file_contexts.bin
+
+# Manually started Qualcomm crypto HAL diagnostic (no FBE activation).
+TW_RECOVERY_ADDITIONAL_RELINK_BINARY_FILES += $(TARGET_OUT_EXECUTABLES)/service
+
+# The local ROM files are intentionally excluded from Git.
+BOARD_RECOVERY_IMAGE_PREPARE_DEPS += \
+    $(DEVICE_PATH)/scripts/stage-crypto-hal.sh \
+    $(DEVICE_PATH)/crypto-hal-files.sha256 \
+    $(addprefix $(DEVICE_PATH)/prebuilt/crypto-hal-local/,$(shell awk '{print $$2}' $(DEVICE_PATH)/crypto-hal-files.sha256))
